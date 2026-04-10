@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Unit Converter</h1>
+    <p class="sub">Convert length, weight and temperature.</p>
+
+    <label>Category
+      <select id="category">
+        <option value="length">Length</option>
+        <option value="weight">Weight</option>
+        <option value="temp">Temperature</option>
+      </select>
+    </label>
+    <label>Value
+      <input type="number" id="value" value="1" />
+    </label>
+    <label>From
+      <select id="from"></select>
+    </label>
+    <label>To
+      <select id="to"></select>
+    </label>
+
+    <button id="calc">Convert</button>
+
+    <div class="result" id="result" hidden>
+      <div class="total"><span>Result</span><strong id="output">—</strong></div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
